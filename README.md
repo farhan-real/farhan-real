@@ -1,133 +1,61 @@
-# Hi, I’m Farhan
+# Hi, I'm Farhan
 
-- **Computer Science Student** at **VIT Chennai**  
-- **Linux Enthusiast**
-- **Focus:** Computer Science Fundamentals, Modern C++, Data Structures & Algorithms, and Python.
-- **AI Integration:** Utilizing AI tools to accelerate learning, debug complex code, and explore low-level concepts.
+Computer Science undergrad at **VIT Chennai** (`2026 to 2030`) and Linux daily driver.  
+I build web apps, simulations, and developer tools from scratch in **JavaScript, Python, and Modern C++**. Rather than wrapping heavy frameworks, I write the core systems myself, and most of my web projects run live at **[farhan-real.github.io](https://farhan-real.github.io/)**.
 
 ---
 
-### Languages & Technologies Used
+### What I Work On
+
+* **Browser Engines & Audio:** Zero dependency 200+ FPS Canvas simulations, WebAssembly (`libopenmpt`) + Web Worker + `AudioWorklet` pipelines, 64 point FFT spectrums, virtualized DOM lists, and offline PWAs.
+* **Languages, Parsers & Tooling:** Custom scripting languages with 20 TPS state machines, offline Markdown + MathJax parsers, and Python tools that unpack Gzip binary payloads and generate dot matrix QR cards.
+* **Optimization & Modeling:** Exact linear programming solvers (`SciPy HiGHS`), thermal decay and Monte Carlo risk analysis, and `Scikit-Learn` / `NetworkX` graph diffusion inference.
+* **Systems & Linux:** Modern C++ (`C++17/20/23` with RAII, smart pointers, move semantics, and templates), POSIX shell automation, and daily driving `CachyOS` / `Arch Linux` under `Hyprland`.
+
+---
+
+### Tech Stack & Environment
 
 **Languages:**  
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
 
-> Yes, I write Modern C++ (C++11/17/20/23), not just C with Classes.
+> Yes, I write Modern C++ (C++17/20/23), not just C with Classes.
 
-**Linux Distros:**  
+**Web, Scientific & Tooling:**  
+![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=webassembly&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=black)
+
+**Databases:**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+
+**Linux & Daily Drivers:**  
 ![CachyOS](https://img.shields.io/badge/CachyOS-00A896?style=for-the-badge&logo=cachyos&logoColor=white)
 ![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)
+![Hyprland](https://img.shields.io/badge/Hyprland-58E1FF?style=for-the-badge&logo=hyprland&logoColor=black)
+![Neovim](https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white)
 ![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 ![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
 ![Alpine Linux](https://img.shields.io/badge/Alpine_Linux-0D597F?style=for-the-badge&logo=alpinelinux&logoColor=white)
 ![Linux Mint](https://img.shields.io/badge/Linux_Mint-87CF3E?style=for-the-badge&logo=linuxmint&logoColor=black)
 
-**Databases:**  
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-
 ---
 
-### Learning Roadmap
-
-<details>
-<summary><b>Python Roadmap</b></summary>
-
-* Core & Language Fundamentals:
-  - [x] Python Syntax & Primitive Data Types
-  - [x] Built-in Functions & Object Methods
-  - [x] Control Flow & Loops
-  - [x] File I/O & Exception Handling (try / except / finally)
-  - [x] List, Dict & Set Comprehensions
-  - [x] Type Hinting
-  - [ ] Functional Tools (map, filter, lambda, functools)
-  - [ ] Iterators, Generators (yield) & Decorators (@decorator)
-
-* Standard Library & Modules:
-  - [x] Core Utility Modules: math, os, sys, logging, subprocess
-  - [x] Data Serialization: json, csv, sqlite3
-  - [x] Regular Expressions (re) & Path Management (pathlib)
-
-* Third-Party Libraries & Frameworks:
-  - [x] Data Science & Analytics: numpy, pandas, matplotlib
-  - [ ] Web Scraping & APIs: requests, BeautifulSoup
-  - [ ] Backend Frameworks: FastAPI or Flask
-  - [ ] Desktop GUI: tkinter
-
-* Advanced & Software Engineering:
-  - [ ] Asynchronous Programming (asyncio, async / await)
-  - [ ] Concurrency & Multithreading (threading, multiprocessing)
-  - [x] Testing & Environment: pytest, Virtual Environments (venv)
-</details>
-
-<details>
-<summary><b>C & Modern C++ Roadmap</b></summary>
-
-* C Fundamentals & Low-Level Systems:
-  - [x] Basic Syntax, Primitive Types & Control Flow
-  - [x] Pointers, References & Pointer Arithmetic
-  - [x] Manual Memory Allocation (malloc, calloc, free)
-  - [x] Structures (struct), Unions & Bit Manipulation
-  - [x] File Handling in C (fopen, fclose, fprintf)
-
-* Modern C++:
-  - [x] Modern Syntax (auto, Range-based for, Lambdas)
-  - [x] Modern Containers (std::optional, std::any, std::variant)
-  - [x] Object-Oriented Programming (Classes, Inheritance, Polymorphism)
-  - [x] Virtual Functions & Abstract Classes
-  - [x] Smart Pointers & RAII (std::unique_ptr, std::shared_ptr, std::weak_ptr)
-  - [x] Move Semantics & Rvalue References (std::move)
-  - [x] Templates & Generic Programming (Function/Class Templates, C++20 Concepts)
-
-* Data Structures, Algorithms & STL:
-  - [x] STL Containers (std::vector, std::map, std::unordered_map, std::set)
-  - [x] STL Adapters & Algorithms (std::stack, std::queue, std::sort, std::binary_search)
-  - [ ] Implementing Custom DSA (Linked Lists, Binary Trees, Graphs, Sorting Algorithms)
-
-* Build Tools & Compiler Mechanics:
-  - [x] Compiler Flags & Toolchains (gcc, g++, -Wall, -O2)
-  - [ ] Build Systems: Makefiles & CMake
-</details>
-
-<details>
-<summary><b>Web Development (HTML & JavaScript)</b></summary>
-
-- [x] HTML5 Semantic Elements & Page Structure
-- [x] DOM Manipulation & Event Listeners
-- [x] Modern JavaScript (ES6+): Arrow Functions, Array Methods (map, filter, reduce)
-- [x] Asynchronous JS: Promises, async / await, fetch API
-</details>
-
-<details>
-<summary><b>Linux & Shell Scripting</b></summary>
-
-* Core Shell & Environment Setup:
-  - [x] Common Linux Commands & File Hierarchy Standard (FHS)
-  - [x] Desktop Environment & Window Manager Dotfiles (KDE Plasma, Hyprland, Xfce)
-  - [x] Shell Scripting & Automation (bash, zsh, POSIX compliance)
-  - [x] Stream Processing & Text Manipulation (grep, sed, awk, cut, tr, xargs)
-  - [x] Terminal Power Tools & Multiplexers (tmux, git, neovim)
-
-* Systems Diagnostics & Process Control:
-  - [x] Process Management & Resource Monitoring (ps, top, htop, btop, kill, pkill)
-  - [ ] System Call & Library Tracing (strace, ltrace)
-  - [ ] Inspecting File Descriptors & Sockets (lsof, fuser)
-  - [ ] Systemd Service & Log Administration (systemctl, journalctl)
-  - [ ] Kernel Logs & Proc Filesystem (/proc, /sys, dmesg, sysctl)
-
-* Networking, Storage & Security:
-  - [ ] Advanced CLI Networking & Socket Analysis (ip, ss, tcpdump, netcat, dig)
-  - [x] Disk Partitioning & Storage Management (lsblk, fdisk, mount, /etc/fstab, rsync)
-  - [ ] Linux Security & Access Control (SUID/SGID/Sticky Bits, ACLs, SSH Tunneling)
-</details>
-
----
-
-📫 **Reach out:** Feel free to explore my repositories or connect with me!
+**Connect:** [Portfolio](https://farhan-real.github.io/) | [LinkedIn](https://linkedin.com/in/shaikfarhan7) | [Email](mailto:farhanworld777@gmail.com)
